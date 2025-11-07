@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:black;
+    font-weight: bold;
+    font-family: BankGothic Md BT;
+}
+
+.clock{
+    border: 1px solid rgb(255, 255, 255);
+    color:rgba(184, 184, 10, 0.441);
+    padding: 80px;
+    border-radius: 10px;
+    background-color: rgba(99, 97, 97, 0.571);
+}
+
+#date{
+    font-size: 20px ;
+    text-align: center;
+}
+.clock ul{
+    list-style: none;
+    display: flex;
+    font-size: 200px;
+    gap: 15px;
+}
+.yk{
+    font-family: 'Courier New', Courier, monospace;
+    color:rgba(255, 217, 0, 0.402);
+    font-size: 20px;
+}
